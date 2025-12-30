@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Course — The Clinical Ladder</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="The Clinical Ladder home">
+        <div class="logo">
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M20 8c-6 0-11 5-11 13 0 12 6 18 9 28 1.3 4.4 3.5 7 6 7 2 0 3-1.9 3.7-4.6.7-2.7 1.1-6 3.3-6s2.6 3.3 3.3 6c.7 2.7 1.7 4.6 3.7 4.6 2.5 0 4.7-2.6 6-7 3-10 9-16 9-28 0-8-5-13-11-13-4 0-7 1.7-11 3.2C27 9.7 24 8 20 8z" stroke="white" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M28 18h8v30h-8" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 26h8M28 34h8M28 42h8" stroke="white" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
+</div>
+        <div>
+          <div class="brand-title">The Clinical Ladder</div>
+          <div class="tagline">App Store vibe</div>
+        </div>
+      </a>
+      <div class="links">
+        <a class="pill" href="courses.html">Browse</a>
+        <a class="pill" href="blog.html">Blog</a>
+        <a class="pill" href="competitions.html">Rewards</a>
+        <a class="pill" href="dashboard.html">Account</a>
+        <a class="cta" href="login.html">Log in</a>
+      </div>
+    </div>
+  </div>
+
+  
+<div class="container">
+  <div class="hero">
+    <div class="tagline">Course</div>
+    <h1 class="h1" style="font-size:34px" id="cTitle">Course title</h1>
+    <p class="sub" id="cMeta">Provider • Category • Format • Location</p>
+    <div id="cBadges" class="badges"></div>
+  </div>
+
+  <div class="grid" style="grid-template-columns: 1.6fr .9fr; align-items:start">
+    <div class="card pad">
+      <div style="display:flex; justify-content:space-between; gap:12px; align-items:flex-start; flex-wrap:wrap">
+        <div>
+          <div class="small">Price</div>
+          <div style="font-size:30px; font-weight:950; letter-spacing:-.02em" id="cPrice">£0</div>
+          <div class="small" id="cDiscount"></div>
+        </div>
+        <div class="row">
+          <button class="btn" id="wishBtn" onclick="TCL.wishlistAddCurrent()">Add to wishlist</button>
+          <button class="btn primary" id="refBtn" onclick="TCL.referralClick()">Continue</button>
+        </div>
+      </div>
+
+      <hr class="hr"/>
+      <div style="font-weight:900; font-size:16px">What you’ll learn</div>
+      <div class="small">Demo content. Providers submit outcomes + prerequisites in a standard format.</div>
+
+      <hr class="hr"/>
+      <div style="font-weight:900; font-size:16px">Verified reviews</div>
+      <table class="table">
+        <thead><tr><th>User</th><th>Rating</th><th>Comment</th></tr></thead>
+        <tbody>
+          <tr><td>Hygienist • 3 yrs</td><td>★★★★★</td><td>Well structured and practical. Worth it.</td></tr>
+          <tr><td>FD • 1 yr</td><td>★★★★☆</td><td>Great instructors, clear steps, good support.</td></tr>
+          <tr><td>Associate • 7 yrs</td><td>★★★★☆</td><td>Would like more case examples but overall strong.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card pad">
+      <div style="font-weight:900; font-size:16px">Rewards</div>
+      <div class="small">Earn points for completed CPD and verified reviews. Unlock tiered discounts.</div>
+      <hr class="hr"/>
+      <div class="course">
+        <div class="small"><b>Example tiers</b></div>
+        <div class="small">• 500 pts → £50 off<br/>• 1000 pts → £120 off<br/>• 2000 pts → VIP partner discounts</div>
+      </div>
+      <div style="height:12px"></div>
+      <a class="btn" href="dashboard.html">See your points</a>
+    </div>
+  </div>
+</div>
+
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script>window.__COURSES__ = [{"id": "CB101", "title": "Composite Bonding Essentials (Hands-on)", "category": "Composite Bonding", "role": ["Foundation Dentist", "Associate Dentist"], "format": "In-person", "location": "London", "provider": "Pearl Dental Academy", "price": 795, "cpd": 8, "rating": 4.7, "reviews": 128, "discount": "10% off (LadderPoints)", "tags": ["Beginner \u2192 Intermediate", "Hands-on"]}, {"id": "RS220", "title": "Restorative Update: Adhesives, Occlusion & Isolation", "category": "Restorative", "role": ["Dentist", "Consultant"], "format": "Online", "location": "Online", "provider": "Occlusion Institute", "price": 149, "cpd": 3, "rating": 4.5, "reviews": 61, "discount": "Earn 200 points", "tags": ["Advanced", "Evidence-based"]}, {"id": "OS210", "title": "Oral Surgery: Extractions & Suturing Bootcamp", "category": "Oral Surgery", "role": ["DFT", "Core Trainee", "Dentist"], "format": "In-person", "location": "Birmingham", "provider": "SutureLab UK", "price": 650, "cpd": 6, "rating": 4.6, "reviews": 74, "discount": "\u00a350 off (code LADDER50)", "tags": ["Intermediate", "Hands-on"]}, {"id": "PD050", "title": "Paediatric Dentistry: Behaviour Guidance & Trauma (Webinar)", "category": "Paediatric", "role": ["Dentist", "Therapist", "Nurse"], "format": "Online", "location": "Online", "provider": "KinderSmile Learning", "price": 0, "cpd": 2, "rating": 4.8, "reviews": 219, "discount": "Free", "tags": ["All levels", "Live Q&A"]}, {"id": "HY120", "title": "Periodontal Masterclass for Hygienists", "category": "Hygienist", "role": ["Dental Hygienist", "Therapist"], "format": "Hybrid", "location": "Manchester + Online", "provider": "PerioPro Collective", "price": 399, "cpd": 5, "rating": 4.6, "reviews": 96, "discount": "Members save 15%", "tags": ["Intermediate", "Clinical protocols"]}, {"id": "PM010", "title": "Practice Management: Compliance, KPIs & Leadership", "category": "Practice Management", "role": ["Practice Manager", "Owner", "Dentist"], "format": "Online", "location": "Online", "provider": "PracticeOps", "price": 0, "cpd": 1, "rating": 4.3, "reviews": 43, "discount": "Free", "tags": ["All levels", "Templates included"]}, {"id": "EN300", "title": "Endodontics Refresher: Diagnosis to Obturation", "category": "Endodontics", "role": ["Dentist", "Associate Dentist"], "format": "Online", "location": "Online", "provider": "EndoFlow Education", "price": 199, "cpd": 4, "rating": 4.4, "reviews": 52, "discount": "5% off with points", "tags": ["Intermediate", "Clinical cases"]}, {"id": "OR140", "title": "Orthodontics for GDPs: Case Selection & Referrals", "category": "Orthodontics", "role": ["Dentist", "Foundation Dentist"], "format": "Online", "location": "Online", "provider": "AlignMentor", "price": 89, "cpd": 2, "rating": 4.2, "reviews": 31, "discount": "Earn 120 points", "tags": ["Beginner", "Practical"]}];</script>
+  <script src="app.js"></script>
+  <script>TCL.initStore();</script>
+  <script>setTimeout(()=>TCL.renderCourseDetail(), 10);</script>
+</body>
+</html>
